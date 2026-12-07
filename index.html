@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        var s = localStorage.getItem('profilecard-theme');
+        if (s === 'light' || s === 'dark') {
+          document.querySelector('meta[name="color-scheme"]').content = s;
+        }
+      } catch (e) {}
+    </script>
+    <title>김윤동 — 프로필 카드</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <article class="profile-card">
+        <div class="card-top">
+          <span class="role-badge">Cyber Security · Web Dev</span>
+          <button
+            type="button"
+            id="theme-toggle"
+            class="theme-btn"
+            aria-label="테마 전환"
+          >
+            🌙 다크 모드
+          </button>
+        </div>
+
+        <header class="profile-header">
+          <div class="avatar" aria-hidden="true">
+            <svg viewBox="0 0 96 96" width="96" height="96" role="img" aria-hidden="true">
+              <defs>
+                <linearGradient id="avatarGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#2563eb" />
+                  <stop offset="100%" stop-color="#0ea5e9" />
+                </linearGradient>
+              </defs>
+              <circle cx="48" cy="48" r="46" fill="url(#avatarGrad)" />
+              <text
+                x="48"
+                y="55"
+                text-anchor="middle"
+                fill="#ffffff"
+                font-size="28"
+                font-weight="800"
+                font-family="system-ui, -apple-system, sans-serif"
+              >
+                YD
+              </text>
+            </svg>
+          </div>
+          <h1>김윤동</h1>
+          <p class="handle">@Victor-33Lt</p>
+          <p class="bio">
+            한국폴리텍대학 강서캠퍼스 사이버보안과에서 웹 콘텐츠 제작과 클라이언트 보안 원리를 탐구하고 있습니다.
+          </p>
+        </header>
+
+        <nav class="sns-row" aria-label="소셜 및 개발 링크">
+          <a
+            class="sns-chip"
+            href="https://github.com/Victor-33Lt"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+          <a
+            class="sns-chip"
+            href="https://victor-33lt.github.io/w13-portfolio/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Portfolio
+          </a>
+          <a
+            class="sns-chip"
+            href="https://github.com/Victor-33Lt/profilecard"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Repository
+          </a>
+        </nav>
+
+        <section class="link-hub" aria-label="주요 프로젝트 바로가기">
+          <a
+            class="hub-link is-featured"
+            href="https://victor-33lt.github.io/w13-portfolio/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>한 학기 웹콘텐츠 포트폴리오 허브</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a
+            class="hub-link"
+            href="https://victor-33lt.github.io/26-w11-mobile-otp/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>CyberOTP Studio (RFC 6238 모바일 OTP)</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a
+            class="hub-link"
+            href="https://Victor-33Lt.github.io/26-w12-password/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>비밀번호 보안 실드 (k-익명성 · AES-GCM)</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </section>
+      </article>
+    </main>
+  </body>
+</html>
